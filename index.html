@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad — Coche Eléctrico AyaTu</title>
+<style>
+  :root {
+    --bg: #1b1f2a;
+    --panel: #242938;
+    --text: #eef1f8;
+    --note: #a9b1cc;
+    --accent: #5b8def;
+    --border: #454c68;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px 64px;
+  }
+  main {
+    width: 100%;
+    max-width: 680px;
+  }
+  h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--note);
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 32px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  p, li {
+    color: var(--note);
+    font-size: 15px;
+  }
+  a {
+    color: var(--accent);
+  }
+  ul {
+    padding-left: 20px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--note);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de Coche Eléctrico AyaTu</h1>
+  <div class="updated">Última actualización: 25 de diciembre de 2026</div>
+
+  <p>Esta política se aplica a la aplicación para Android <strong>Coche Eléctrico AyaTu</strong>
+    (<code>com.ayatu.cocheelectrico</code>), desarrollada por Javier Iglesias como proyecto personal.</p>
+
+  <div class="card"><strong>Resumen:</strong> la app no tiene cuentas de usuario, ni publicidad, ni analítica,
+    ni servidores propios. Tu coche, tus favoritos y tus sitios se guardan en tu móvil. Para enseñar el mapa, buscar
+    direcciones y calcular rutas, la app consulta servicios de terceros, que reciben los datos que se detallan aquí;
+    entre ellos, tu ubicación precisa si calculas una ruta desde tu posición.</div>
+
+  <h2>Ubicación</h2>
+  <p>La app usa tu ubicación, con tu permiso y solo mientras está abierta, para centrar el mapa, buscar cargadores
+    cercanos, calcular rutas desde donde estás y descontar la carga del coche al conducir. No la usa en segundo plano.
+    Puedes usar la app sin dar este permiso.</p>
+
+  <h2>Qué se envía y a quién</h2>
+  <ul>
+    <li><strong>Rutas:</strong> el punto de salida y el de destino se envían al servidor de rutas de FOSSGIS
+      (<code>routing.openstreetmap.de</code>) o, si no responde, al de OSRM (<code>router.project-osrm.org</code>). Si
+      sales de «Mi posición», la salida es tu <strong>ubicación precisa</strong>.</li>
+    <li><strong>Cargadores:</strong> la zona del mapa o de la ruta que consultas, o el cargador que abres, se envía a
+      Mapa REVE, de Red Eléctrica (<code>mapareve.es</code>).</li>
+    <li><strong>Buscador de direcciones:</strong> el texto que buscas y una zona aproximada (unos 10 km) se envían a Photon,
+      de Komoot (<code>photon.komoot.io</code>).</li>
+    <li><strong>Mapa de fondo:</strong> las zonas del mapa que ves se piden a OpenFreeMap
+      (<code>openfreemap.org</code>) y, con la vista de satélite, a Esri (<code>arcgisonline.com</code>).</li>
+    <li><strong>Sitios de Google Maps y Waze:</strong> si importas un enlace corto, la app lo abre en Google o Waze para saber
+      dónde está. Si al sitio le falta la posición o el nombre, se envía a Photon su nombre o sus coordenadas.</li>
+  </ul>
+  <p>Todas estas conexiones van cifradas (HTTPS). Como en cualquier conexión a internet, esos servicios reciben también la
+    dirección IP de tu móvil, y tratan los datos según sus propias políticas. La app no envía tu nombre, tu correo ni
+    ningún identificador tuyo. El desarrollador no recibe ninguno de estos datos.</p>
+  <p>Si abres un cargador en Google Maps, en Waze o en la app de un operador, esa app recibe el lugar elegido y se rige
+    por su propia política.</p>
+
+  <h2>Bluetooth y datos del coche</h2>
+  <p>Si conectas un adaptador OBD, la app lee por Bluetooth el nivel de carga del coche, solo con la app en pantalla. Esa
+    lectura no sale del móvil, y la búsqueda de adaptadores no se usa para saber dónde estás.</p>
+
+  <h2>Datos que se guardan en tu móvil</h2>
+  <ul>
+    <li>El coche elegido, su carga, los favoritos, los sitios guardados y los ajustes.</li>
+    <li>Un registro técnico de lo que hace la app (para localizar fallos). Solo sale del móvil si tú lo
+      compartes expresamente desde la app.</li>
+  </ul>
+  <p>Todo ello se borra al desinstalar la app o al borrar sus datos. El desarrollador no tiene acceso a nada de esto.</p>
+
+  <h2>Enlace de donación (Stripe)</h2>
+  <p>La pantalla de ayuda tiene un enlace opcional para invitar a un café al desarrollador. Se abre en el
+    navegador, en la página de pago de Stripe; la app no recibe ni trata ningún dato de pago. Es una propina
+    voluntaria que no desbloquea nada.</p>
+
+  <h2>Menores</h2>
+  <p>La app está pensada para conductores y no está dirigida a menores de 18 años.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si la app cambia lo que hace con los datos, esta página se actualizará y cambiará su fecha.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier duda sobre esta política de privacidad, puedes escribir a
+    <a href="mailto:javier.iglesias10@gmail.com">javier.iglesias10@gmail.com</a>.</p>
+  <footer>Coche Eléctrico AyaTu — Javier Iglesias</footer>
+</main>
+</body>
+</html>
