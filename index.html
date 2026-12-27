@@ -71,7 +71,7 @@
 <body>
 <main>
   <h1>Política de privacidad de Coche Eléctrico AyaTu</h1>
-  <div class="updated">Última actualización: 25 de diciembre de 2026</div>
+  <div class="updated">Última actualización: 27 de diciembre de 2026</div>
 
   <p>Esta política se aplica a la aplicación para Android <strong>Coche Eléctrico AyaTu</strong>
     (<code>com.ayatu.cocheelectrico</code>), desarrollada por Javier Iglesias como proyecto personal.</p>
@@ -88,9 +88,13 @@
 
   <h2>Qué se envía y a quién</h2>
   <ul>
-    <li><strong>Rutas:</strong> el punto de salida y el de destino se envían al servidor de rutas de FOSSGIS
-      (<code>routing.openstreetmap.de</code>) o, si no responde, al de OSRM (<code>router.project-osrm.org</code>). Si
+    <li><strong>Rutas:</strong> el punto de salida y el de destino se envían al servidor de rutas Valhalla de FOSSGIS
+      (<code>valhalla1.openstreetmap.de</code>), junto con los cortes de carretera que hay que rodear. Si no responde, se
+      envían a otro servidor de FOSSGIS (<code>routing.openstreetmap.de</code>) o al de OSRM
+      (<code>router.project-osrm.org</code>). Si
       sales de «Mi posición», la salida es tu <strong>ubicación precisa</strong>.</li>
+    <li><strong>Cortes de carretera:</strong> al calcular una ruta, la app descarga de la DGT
+      (<code>nap.dgt.es</code>) la lista de incidencias. A la DGT no se le envía ni tu ubicación ni tu ruta.</li>
     <li><strong>Cargadores:</strong> la zona del mapa o de la ruta que consultas, o el cargador que abres, se envía a
       Mapa REVE, de Red Eléctrica (<code>mapareve.es</code>).</li>
     <li><strong>Buscador de direcciones:</strong> el texto que buscas y una zona aproximada (unos 10 km) se envían a Photon,
